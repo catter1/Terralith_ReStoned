@@ -1,12 +1,12 @@
 {
     "pack": {
-        "description": "An offical add-on to Terralith that re-adds normal Andesite, Diorite, and Granite blobs underground",
+        "description": "An official add-on to Terralith that re-adds normal Andesite, Diorite, and Granite blobs underground",
         "pack_format": 15,
         "supported_formats": [
             15,
-            999
+            121
         ],
         "min_format": 15,
-        "max_format": 999
+        "max_format": [121, 0]
     }
 }
